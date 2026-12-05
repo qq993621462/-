@@ -1,7 +1,13 @@
 {
   "functions": {
-    "api/*.php": {
+    "api/sv.php": {
+      "runtime": "vercel-php@0.7.1"
+    },
+    "api/ksjx.php": {
       "runtime": "vercel-php@0.7.1"
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" }
+  ]
 }
