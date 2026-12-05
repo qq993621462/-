@@ -1,4 +1,18 @@
 cf_sv_proxy
 docs
 img
+api/bilibili
+api/doubao
+api/douyin-cloudflare workers
+api/douyin-home
+api/douyin
+api/jimengai
+api/xiaohongshu
+api/pipigx.php
+api/ppxia.php
+api/svproxyurl.php
+api/toutiao.php
+api/weibo.php
+api/weibo_v.php
 api/wyy.py
+api/zuiyou.php
