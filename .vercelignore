@@ -4,4 +4,4 @@ img
 api/*
 !api/sv.php
 !api/kuaishou/
-!api/common/
+!api/kuaishou/*
