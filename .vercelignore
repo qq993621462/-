@@ -1,7 +1,4 @@
 cf_sv_proxy
 docs
 img
-api/*
-!api/sv.php
-!api/kuaishou/
-!api/kuaishou/*
+api/wyy.py
