@@ -1,6 +1,9 @@
 {
   "functions": {
-    "api/**/*.php": {
+    "api/kuaishou/ksjx.php": {
+      "runtime": "vercel-php@0.7.1"
+    },
+    "api/sv.php": {
       "runtime": "vercel-php@0.7.1"
     }
   }
